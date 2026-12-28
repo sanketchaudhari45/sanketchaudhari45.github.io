@@ -1,0 +1,83 @@
+{
+ "updated": "2026-12-28T15:03:05.299Z",
+ "items": [
+  {
+   "source": "GitHub",
+   "title": "Secret scanning adds Anthropic and Baseten detectors",
+   "link": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "date": "2026-12-26T20:43:11.000Z"
+  },
+  {
+   "source": "GitHub",
+   "title": "Automations cron trigger and more in Copilot for JetBrains",
+   "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "date": "2026-12-24T19:35:18.000Z"
+  },
+  {
+   "source": "AWS",
+   "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+   "date": "2026-12-24T18:09:00.000Z"
+  },
+  {
+   "source": "AWS",
+   "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+   "date": "2026-12-24T08:30:00.000Z"
+  },
+  {
+   "source": "AWS",
+   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+   "date": "2026-12-23T22:23:00.000Z"
+  },
+  {
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+   "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+   "date": "2026-12-23T18:30:00.000Z"
+  },
+  {
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+   "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+   "date": "2026-12-22T18:30:00.000Z"
+  },
+  {
+   "source": "Docker",
+   "title": "My 2026 in Agents",
+   "link": "https://www.docker.com/blog/my-2026-in-agents/",
+   "date": "2026-12-22T17:00:00.000Z"
+  },
+  {
+   "source": "Google Cloud",
+   "title": "What’s new in AI infrastructure and orchestration in December",
+   "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+   "date": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "source": "Google Cloud",
+   "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+   "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+   "date": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "source": "Azure",
+   "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+   "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+   "date": "2026-12-16T21:00:00.000Z"
+  },
+  {
+   "source": "Azure",
+   "title": "The path from AI spend to AI value runs through your infrastructure",
+   "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+   "date": "2026-12-14T17:00:00.000Z"
+  },
+  {
+   "source": "HashiCorp",
+   "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+   "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+   "date": "2026-12-11T14:00:00.000Z"
+  }
+ ]
+}

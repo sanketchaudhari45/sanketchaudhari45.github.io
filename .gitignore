@@ -1,0 +1,19 @@
+*
+!dist/
+!dist/**
+!assets/
+!assets/**
+!index.html
+!.nojekyll
+!scroll images/
+!scroll images/**
+!.gitignore
+!.github/
+!.github/**
+!site/
+!site/**
+site/node_modules/
+site/dist/
+site/blender/
+site/scripts/shorts.py
+.env*
