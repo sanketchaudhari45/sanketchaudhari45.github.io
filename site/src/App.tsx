@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Board, FRESH, type Score } from './Board'
 import { TILES_PER_REPAIR } from './game'
 import { CLOUDS_OPEN, CLOUDS_SHUT, ease, type Hero } from './hero-shared'
-import { LINKS } from './content'
 import { Cloud, Person } from './Guide'
 import { ClusterDemo } from './ClusterDemo'
 import { Lakshat } from './Lakshat'
@@ -11,6 +10,7 @@ import { Brand } from './Brand'
 import { CloudNews } from './CloudNews'
 import { Contact } from './Contact'
 import { Hire } from './Hire'
+import { Recruiter } from './Recruiter'
 import { Work } from './Work'
 import { Studio } from './Studio'
 import station from './station.json'
@@ -227,33 +227,7 @@ export function App() {
         <Contact />
       </main>
 
-      <dialog ref={dialog} aria-labelledby="rv" onClick={(e) => { if (e.target === dialog.current) dialog.current?.close() }}>
-        <div className="sheet">
-          <button className="close" aria-label="Close" onClick={() => dialog.current?.close()}>×</button>
-          <Person pose="hello" />
-          <h2 id="rv">Sanket Chaudhari</h2>
-          <p>DevOps engineer and AI-assisted developer in Pune, India. Runs pipelines, containers and cloud, and ships products built with Claude Code, Antigravity and Codex.</p>
-          <h3>Work</h3>
-          <ul>
-            <li><b>Freelancer &amp; Founder</b><span>@scromind, AI and automation advisor, open to work</span></li>
-            <li><b>Pre-Production Analyst, DevOps Operations</b><span>blkbox.ai, Apr 2026 to Aug 2026</span></li>
-            <li><b>DevOps Engineer</b><span>AIQOD, June 2024 to Feb 2025</span></li>
-            <li><b>YouTube creator</b><span>10K+ subscribers, 1M+ views, 2016 to 2023</span></li>
-          </ul>
-          <h3>Tools</h3>
-          <p>Kubernetes, Docker, Terraform, Jenkins, GitLab, AWS, Linux, Prometheus, Grafana, Python, Node.js, Claude Code, Antigravity, Codex</p>
-          <h3>Built</h3>
-          <ul>
-            <li><b>Maplewick Station</b><span>Unity mobile game, in development</span></li>
-            <li><b>Lakshat</b><span>Family reminder app, live</span></li>
-            <li><b>YouTube Automation 2.0</b><span>Video pipeline, in use</span></li>
-            <li><b>Mystic Expedition</b><span>Android word game, not released yet</span></li>
-          </ul>
-          <h3>Degree</h3>
-          <p>B.Tech in Computer Engineering, North Maharashtra University, 9.02 CGPA</p>
-          <div className="row"><a className="btn" href={LINKS.offer} target="_blank" rel="noreferrer">Offer me a job</a><a className="btn plain" href={LINKS.mail}>Email me</a></div>
-        </div>
-      </dialog>
+      <Recruiter ref={dialog} />
     </>
   )
 }

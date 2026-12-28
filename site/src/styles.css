@@ -125,19 +125,6 @@ dd { font-size: 32px; font-variant-numeric: tabular-nums }
 .end ul { display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 0; margin-top: 40px; list-style: none }
 .end li a { display: inline-block; padding: 10px 0; font-weight: 600; text-underline-offset: 5px }
 
-dialog { margin: auto; width: min(620px, 100vw - 24px); max-height: calc(100dvh - 32px); border: 0; padding: 0; border-radius: 24px; background: #fff; color: var(--ink) }
-dialog::backdrop { background: #0a1a33b3 }
-.sheet { position: relative; padding: clamp(22px, 5vw, 38px) }
-.sheet img { border-radius: 50%; display: block }
-.sheet h2 { font-size: 38px; margin: 14px 0 6px }
-.sheet h3 { font-size: 20px; margin: 18px 0 4px; color: #1a62ad }
-.sheet ul { list-style: none; padding: 0 }
-.sheet li { display: flex; flex-wrap: wrap; gap: 0 10px; justify-content: space-between; padding: 3px 0 }
-.sheet b { font-weight: 600 }
-.sheet .row { margin-top: 26px }
-.close { position: absolute; right: 16px; top: 14px; width: 48px; height: 48px; font-size: 32px; line-height: 1; border-radius: 12px }
-.close:hover { background: #eef3f9 }
-
 /* ---------- narrow and tall screens */
 @media (max-width: 1080px) and (min-aspect-ratio: 19/20) { .info dl > div:nth-child(n + 3) { display: none } }
 @media (max-aspect-ratio: 19/20) {
