@@ -46,11 +46,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
+      actions: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.live.outputs.page_url }}
     steps:
+      # While Settings > Pages is on "Deploy from a branch", GitHub also publishes the old site
+      # from the repository root on every push. Whoever finishes last wins, so let it go first.
+      - name: Wait for the old publisher
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 40); do
+            left=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&per_page=50" \
+              --jq '[.workflow_runs[] | select(.path == "dynamic/pages/pages-build-deployment" and .status != "completed")] | length') || left=unknown
+            echo "old publisher runs still going: $left"
+            [ "$left" = 0 ] && break
+            sleep 6
+          done
       - id: live
         uses: actions/deploy-pages@v5
