@@ -32,7 +32,7 @@ export function Work() {
           <ol className="stops">
             {JOBS.map((j, i) => <Stop key={j.role} job={j} open={i < 2} />)}
             <li className="stop in last">
-              <p className="sign"><b>North Maharashtra University</b><span>Where it started</span></p>
+              <p className="sign"><b>North Maharashtra University</b><span>2023</span></p>
               <div className="card degree"><strong>9.02<small>CGPA</small></strong><div><h3>Bachelor of Technology in Computer Engineering</h3><p>Software development, system design and engineering principles.</p></div></div>
             </li>
           </ol>

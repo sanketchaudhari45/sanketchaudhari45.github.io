@@ -2,6 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { BASE, Cluster, podName } from './cluster.ts'
+import { picks, topic } from './picks.ts'
 import { check, extend, letter, near, size, tap, type Level } from './words.ts'
 
 const run = (c: Cluster, s: number, watch = () => {}) => { for (let i = 0; i < s * 30; i++) { c.tick(1 / 30); watch() } }
@@ -84,4 +85,17 @@ test('every bonus word can be found, and every hidden word has a clue', () => {
       assert.ok(Array.from({ length: size(l) ** 2 }, (_, i) => i).some((i) => walk(i, 0, [i])), `${w} in ${l.title}`)
     }
   }
+})
+
+test('the news shows small groups with a mix of companies, most useful first', () => {
+  const p = (source: string, title: string, date = '2026-12-20') => ({ source, title, date, link: `https://x/${title}` })
+  const all = [p('AWS', 'New region'), p('AWS', 'Kubernetes on EKS'), p('AWS', 'More regions'), p('GitHub', 'Secret scanning'), p('Azure', 'Office hours'), p('Docker', 'Container builds'), p('Azure', 'Kubernetes news', '2026-08-01')]
+  const g = picks(all)
+  assert.equal(g.length, 2)
+  assert.equal(g[0][0].title, 'Kubernetes on EKS')
+  assert.equal(new Set(g[0].map((x) => x.source)).size, 3)
+  assert.equal(new Set(g.flat().map((x) => x.link)).size, 6)
+  assert.deepEqual(picks([]), [])
+  assert.equal(picks(all.slice(0, 2))[0].length, 2)
+  assert.equal(topic('Secret scanning adds more'), 'Security')
 })

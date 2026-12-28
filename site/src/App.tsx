@@ -141,7 +141,7 @@ export function App() {
           <a href="#work">Work</a>
           <a href="#contact">Contact</a>
         </nav>
-        <button className="chip" onClick={() => dialog.current?.showModal()}><span className="long">30-second recruiter view</span><span className="short">Recruiter view</span></button>
+        <button className="pass" aria-label="30-second recruiter view" onClick={() => dialog.current?.showModal()}><span className="stub">30<small>sec</small></span><span className="slip"><b><span className="wide">Recruiter view</span><span className="tiny">Recruiter</span></b><small className="wide">My story, the fast way</small></span></button>
       </header>
 
       <main>
