@@ -130,7 +130,7 @@ export async function createHero(canvas: HTMLCanvasElement, calm: boolean): Prom
     camera.aspect = W / H; camera.updateProjectionMatrix()
     tall = camera.aspect < 0.95
     const half = Math.tan((camera.fov / 2) * RAD) * camera.aspect
-    dist = tall ? Math.max(7.6 / half, 31) : Math.max(13.1 / half, 32.2)
+    dist = tall ? Math.max(7.6 / half, 16 / Math.tan((camera.fov / 2) * RAD), 31) : Math.max(13.1 / half, 32.2)
     aimY = tall ? 6.2 : 5.05
     const rows = tall ? [[0, 1, 2], [3, 4, 5]] : [[0, 1, 2, 3, 4, 5]]
     rows.forEach((row, k) => {

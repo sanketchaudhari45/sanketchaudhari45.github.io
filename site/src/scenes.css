@@ -196,6 +196,7 @@ form { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr
 /* name */
 .nav { transition: transform .3s } .nav.away:not(:focus-within) { transform: translateY(-110%) }
 .brand { display: flex; flex-direction: column; min-width: 7.2em; min-height: 46px; justify-content: center; white-space: nowrap } .brand small { font: 600 16px/1.15 Mukta; letter-spacing: 0; color: #ffd873; padding-bottom: 5px; animation: born .3s ease-out } .roll { display: flex } .roll i { font-style: normal; animation: roll .4s calc(var(--i) * .022s) cubic-bezier(.2, 1.6, .4, 1) both } @keyframes roll { from { transform: translateY(80%) rotateX(80deg); opacity: 0 } }
+.stop .ask { margin: 18px 0 0 }
 footer { margin-top: 60px; color: #b9c9de; font-size: 16px }
 
 /* ---------- guide inside the hero and Maplewick */

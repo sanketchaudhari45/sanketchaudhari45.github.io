@@ -9,8 +9,20 @@ export const LINKS = {
   mail: `mailto:${MAIL_ADDRESS}`,
 }
 
-export type Job = { role: string; place: string; date: string; length: string; points: string[]; tags: string[] }
+export type Job = { role: string; place: string; date: string; length: string; points: string[]; tags: string[]; ask?: string }
 export const JOBS: Job[] = [
+  {
+    role: 'Freelancer & Founder', place: '@scromind', date: 'Open to work now', length: 'My own brand, ongoing',
+    points: [
+      'Advise people, businesses and small organisations on where AI and automation can save them time.',
+      'Build automations that take over slow, repeated work.',
+      'Join teams as a collaborator, from the first idea to a working tool.',
+      'Test new AI models and tools, so I can recommend what fits the job.',
+      'Share what I learn and keep sharpening my AI skills.',
+    ],
+    tags: ['AI advisory', 'Automation', 'Workflow improvement', 'AI model testing', 'Collaboration', 'Knowledge sharing'],
+    ask: 'Work with me',
+  },
   {
     role: 'Pre-Production Analyst, DevOps Operations', place: 'blkbox.ai, Pune', date: 'Apr 2026 to Aug 2026', length: '5 months',
     points: [
@@ -23,7 +35,7 @@ export const JOBS: Job[] = [
     tags: ['Kubernetes', 'Docker', 'Terraform', 'Jenkins', 'GitLab', 'Prometheus', 'Grafana', 'Nagios', 'SAST/DAST', 'Linux'],
   },
   {
-    role: 'DevOps Engineer', place: 'AIQOD, Pune', date: 'June 2024 to Mar 2026', length: '1.8 years',
+    role: 'DevOps Engineer', place: 'AIQOD, Pune', date: 'June 2024 to Feb 2025', length: '9 months',
     points: [
       'Set up development, UAT and production environments and their databases for new projects, with Jenkins CI/CD pipelines.',
       'Deployed MERN stack applications through CI/CD and fixed what broke.',

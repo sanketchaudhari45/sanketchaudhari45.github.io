@@ -14,7 +14,8 @@ function Stop({ job, open }: { job: Job; open: boolean }) {
       <div className="card">
         <h3>{job.role}</h3><p className="long">{job.length}</p>
         <p className="tags">{job.tags.map((t) => <span key={t}>{t}</span>)}</p>
-        <details open={open}><summary>What I did there</summary><ul>{job.points.map((p) => <li key={p}>{p}</li>)}</ul></details>
+        <details open={open}><summary>{job.ask ? 'What I do' : 'What I did there'}</summary><ul>{job.points.map((p) => <li key={p}>{p}</li>)}</ul></details>
+        {job.ask && <p className="ask"><a className="btn small" href="#contact">{job.ask}</a></p>}
       </div>
     </li>
   )

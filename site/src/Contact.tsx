@@ -86,7 +86,7 @@ export function Contact() {
           <Letter />
         </div>
         <Calls />
-        <footer>© {new Date().getFullYear()} Sanket Chaudhari. Built with AI tools, Blender and Three.js.</footer>
+        <footer>© {new Date().getFullYear()} Sanket Chaudhari. I vibe-coded this whole world: my ideas, AI speed, Blender and Three.js.</footer>
       </div>
     </section>
   )

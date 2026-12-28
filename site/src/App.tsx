@@ -235,8 +235,9 @@ export function App() {
           <p>DevOps engineer and AI-assisted developer in Pune, India. Runs pipelines, containers and cloud, and ships products built with Claude Code, Antigravity and Codex.</p>
           <h3>Work</h3>
           <ul>
+            <li><b>Freelancer &amp; Founder</b><span>@scromind, AI and automation advisor, open to work</span></li>
             <li><b>Pre-Production Analyst, DevOps Operations</b><span>blkbox.ai, Apr 2026 to Aug 2026</span></li>
-            <li><b>DevOps Engineer</b><span>AIQOD, June 2024 to Mar 2026</span></li>
+            <li><b>DevOps Engineer</b><span>AIQOD, June 2024 to Feb 2025</span></li>
             <li><b>YouTube creator</b><span>10K+ subscribers, 1M+ views, 2016 to 2023</span></li>
           </ul>
           <h3>Tools</h3>
