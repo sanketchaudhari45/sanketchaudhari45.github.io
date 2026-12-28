@@ -11,7 +11,7 @@ const STOPS = [
 const BUILT = [
   { id: 'maplewick', name: 'Maplewick Station', what: 'Unity game, in development', art: 'st-house_1' },
   { id: 'lakshat', name: 'Lakshat', what: 'Family reminder app, live', art: 'lk-bird' },
-  { id: 'studio', name: 'YouTube Automation 2.0', what: 'Video pipeline, in use', art: 'p-clapper' },
+  { id: 'youtube', name: 'YouTube Automation 2.0', what: 'Video pipeline, in use', art: 'p-clapper' },
   { id: 'mystic', name: 'Mystic Expedition', what: 'Word game, not released yet', art: 'p-compass' },
 ]
 const TOOLS = [
